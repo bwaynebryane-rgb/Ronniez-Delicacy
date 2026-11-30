@@ -92,5 +92,28 @@ function bookService(s){window.open("https://wa.me/254713585091?text="+encodeURI
 function sendOrder(){let name=document.getElementById('name').value;let phone=document.getElementById('phone').value;let loc=document.getElementById('location').value;let notes=document.getElementById('notes').value;let date=document.getElementById('date').value;let del=document.getElementById('delivery').value;if(!name||!phone){alert('Please fill Name and Phone');return;}let msg="Hi Ronniez! Booking: "+notes+" | Date: "+date+" | Name: "+name+" | Phone: "+phone+" | Location: "+loc+" | "+del;window.open("https://wa.me/254700000000?text="+encodeURIComponent(msg),"_blank");}
 render();
 </script>
+<section id="book" style="padding:30px; background:#fff8e1; text-align:center,">
+<h2>Book Ronniez For Your Event</h2>
+<p>Birthdays , Graduation , choma</p>
+<form>
+<input type="text" placeholder="Your Name" required style="paddding:10px; margin:5px width:80%;">
+<br>
+<input type="text" placeholder="Phone Number" required style ="padding.10px; margin:5px; width:80%;">
+<br>
+<select style="padding:10px; margin5px; width:80%;">
+<option>Mbuzi Choma</option>
+<option>Catering</option>
+<option>cakes</option>
+<option>Full Event</option>
+</select>
+</br>
+<input type="date" required style="padding:10px: margin:5px;width:80%;">
+<br>
+<input type="number" placeholder="Number of People" style="padding:10px; margin:5px;width:80%;
+<br>
+<button type="submit" style="padding:12px 20px; background:#4a1a00; color:white; border:none;">Request Booking</button>
+</form>
+<p>Pay deposit via M-PESA to secure your date </p>
+</section>
 </body>
 </html>
